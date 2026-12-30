@@ -54,6 +54,12 @@ Different compositions can suit different purposes, and there need not be a sing
 
 Compose. Test against the cost model. Find why it falls short. Change what needs changing. Measure again. Not every part has to be resolved at the start: a well set core shows the open places, to be filled later by me or by others.
 
+A prior is compressed understanding. What a completed search makes understood can be kept and built on, and where it can be derived from the first principles of the problem space it need not be searched for at all. Whether to keep it or regenerate it is decided by the cost model, which weighs storage, generation time and coverage. Compact is not the same as covering: a prior is used to certify only once its coverage of the space is established.
+
+The defined space is the object to reason from. Understanding is derived from the definition of the problem and solution spaces and is never fitted from empirical results back to a principle. Grounded in it, the method calculates optimizations as well as measuring them, and what is derived passes from the route that excludes from the defined space to the route that builds from the solution space. Where the two meet, the meeting is a relation between their definitions. Coherence alone does not establish truth, but the method anchors every derivation to the definition of the space, so what is derived is true relative to that definition; whether a definition fits a space met in nature stays open to modification if disproven empirically.
+
+The method applies to itself. The scientific method, understood agnostically, is a problem space defined from first principles, the methodology is a solution to it, and these documents are integrated specifications that convey that solution. They are open fronts like any other, optimized for length, for how fast a reader takes them up, and for how much of the method they pin down. Its scope is the problem spaces that follow the constraints that define them, and that scope stays open to expanding.
+
 Every integrated specification is an open front. To progress you choose, to a threshold you find acceptable, and the choice is recorded as a choice. Optimality is only ever relative to the cost model, and a use of a part is excluded only for a reason found in the part.
 
 Every integrated specification stays open to replacement. When something does better under the cost model, it can come in, and what it disturbs is counted.
