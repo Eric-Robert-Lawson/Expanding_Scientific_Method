@@ -54,6 +54,8 @@ Different compositions can suit different purposes, and there need not be a sing
 
 Compose. Test against the cost model. Find why it falls short. Change what needs changing. Measure again. Not every part has to be resolved at the start: a well set core shows the open places, to be filled later by me or by others.
 
+Every integrated specification is an open front. To progress you choose, to a threshold you find acceptable, and the choice is recorded as a choice. Optimality is only ever relative to the cost model, and a use of a part is excluded only for a reason found in the part.
+
 Every integrated specification stays open to replacement. When something does better under the cost model, it can come in, and what it disturbs is counted.
 
 The method can also be turned on itself. It takes a scientific methodology as one of its own integrated specifications, composes it with others, and can be improved in the same way it improves anything else. That is why I call it meta-recursive.
