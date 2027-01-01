@@ -46,7 +46,7 @@ The record of that session, with its drift log, is held with the work, outside t
 
 - The checks of point 2 fire without a guide, so that they are enforced and not only re-read.
 - The same problem space is run by several agents and the compositions are compared under the cost model (point 15, Path B).
-- The same problem is run with and without the written method, and the two are compared under the same cost model.
+- The same problem is run with and without the written method, and the two are compared under the same cost model. A result in which the method arm does no better under that cost model counts against the method.
 - A certification at a scale that others can verify.
 - The classification of integrated specifications across fields (point 12).
 - The agent produces a derivation of a relation between two definitions and checks it against enumerations at the sizes where they can be complete. The derivation is what is recorded, and the enumeration is the check.
