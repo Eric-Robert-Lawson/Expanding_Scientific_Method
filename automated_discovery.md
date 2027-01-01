@@ -17,7 +17,7 @@ He states that recognizing the open front in integrated specifications lets disc
 - Composition of integrated specifications, measured by a cost model (points 6 to 9).
 - The information to certify is fixed by the problem space; its scope is composed, and the procedure is measured against the cost model (points 8 and 20).
 - Every integrated specification is an open front; a choice is made to progress and recorded as a choice (point 21).
-- Understanding is derived from the defined problem and solution spaces and is never fitted from empirical results back to a principle. Optimizations are calculated from that grounding as well as measured, and what is derived passes between the routes (point 23).
+- Understanding is derived from the defined problem and solution spaces and is never fitted from empirical results back to a principle. Optimizations are calculated from that grounding as well as measured, and what is derived passes between the routes (point 23). A survey of empirical results finds candidates, which are certified by proof before they count as first-principles understanding (points 23 and 28).
 - What is derived is recorded as a prior, and the cost model decides whether to keep it or regenerate it (point 22).
 - A recursive relation between instances is a first-principles property of any generalised problem space, and each way of integrating it into a specification has a cost the cost model measures (points 26 and 27).
 - The method is a systematic extension of the standard scientific method and does not conflict with it (point 17).
@@ -25,21 +25,21 @@ He states that recognizing the open front in integrated specifications lets disc
 
 ## 3. What is shown at small scale
 
-One guided session, 27 to 30 December 2026. (The session's own, proposed.) In it a relation between two definitions was derived by comparing them, and the derived statements are recorded as priors in section 3.20 of the record. The guide had no formal knowledge of the problem space; the agent chose it. The results were derived from first principles under the guide's direction. The guide's corrections were of these kinds, and each became a written statement:
+One guided session, 27 to 30 December 2026. (The session's own, proposed.) In it a relation between two definitions was derived by comparing them, and the derived statements are recorded as priors in the session's record. The guide had no formal knowledge of the problem space; the agent chose it. The results were derived from first principles under the guide's direction. The guide's corrections were of these kinds, and each became a written statement:
 - never treat the part under test as the hard core;
 - do not blur derived statements with patterns fitted at small scope;
 - state a result as the invariant principle plus a cost-model measurement, never as the extent of the empirical reach;
 - do not narrow what a part may be used for before the cost model decides;
-- do not look for a first principle in small-case counts: derive it from the defined object (point 23).
+- a pattern found in small-case counts is a candidate, not the principle: derive it from the defined object (points 23 and 28).
 - when he points to a property that emerges from first principles, treat it as a property under investigation and not as an absolute to be corrected. (The session's own, proposed.)
 
-The record of that session, with its drift log, is `schur_work_record.md` (section 4, items 5 to 5e). Each entry is a failure, who caught it, and the rule it produced.
+The record of that session, with its drift log, is held with the work, outside this set. Each entry is a failure, who caught it, and the rule it produced.
 
 ## 4. What is not shown
 
 - Reproducibility without a guide. The same kinds of drift recurred within the session and were caught by the guide.
 - Any reach beyond what is already known for that problem space. He states that this is a cost-model scaling concern, a matter of machine limits, and does not bear on whether the principle works; the method addresses it by choosing the scope and the form of the certificate.
-- A certification. None was completed in that session. The question that would let the cheaper route be trusted (H5 in the record) is restated from the definitions and not derived. The estimate of what a five-box certification costs is in section 3.18 of the record.
+- A certification. None was completed in that session. The question that would let the cheaper route be trusted is restated from the definitions and not derived. The estimate of what a certification at the problem's largest instance costs is in the session's record.
 - The automation itself.
 
 ## 5. What would test it (The session's own, proposed.)
