@@ -19,7 +19,7 @@ He states that recognizing the open front in integrated specifications lets disc
 - Every integrated specification is an open front; a choice is made to progress and recorded as a choice (point 21).
 - Understanding is derived from the defined problem and solution spaces and is never fitted from empirical results back to a principle. Optimizations are calculated from that grounding as well as measured, and what is derived passes between the routes (point 23). A survey of empirical results finds candidates, which are certified by proof before they count as first-principles understanding (points 23 and 28).
 - What is derived is recorded as a prior, and the cost model decides whether to keep it or regenerate it (point 22).
-- A recursive relation between instances is a first-principles property of any generalised problem space, and each way of integrating it into a specification has a cost the cost model measures (points 26 and 27).
+- A navigational relation between instances is a first-principles property of any generalised problem space, and each way of integrating it into a specification has a cost the cost model measures (points 26 and 27).
 - The method is a systematic extension of the standard scientific method and does not conflict with it (point 17).
 - (The session's own, proposed.) The statements under "What this asks of a session" are the form in which this discipline is written for an agent: they are re-read at each step, and the drift appears where they are not.
 
