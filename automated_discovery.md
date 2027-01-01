@@ -1,6 +1,6 @@
 # Automated discovery: status and conditions
 
-*A draft compiled on 30 December 2026. Statements marked "He states" are the designer's, in his words as closely as a summary allows. Anything marked "(The session's own, proposed.)" is not his until he approves it. To be corrected by him.*
+*A draft compiled on 30 December 2026, updated 31 December 2026. Statements marked "He states" are the designer's, in his words as closely as a summary allows. Anything marked "(The session's own, proposed.)" is not his until he approves it. To be corrected by him.*
 
 This is not part of the method. The method is stated in `method_read_first.md` and `the_method_for_a_first_reader.md`, in terms that name no problem space. This document holds a consequence of the method and its status, which change with the work, so it is dated and corrected over time. Statements of the method are pointed to by their point number and are not copied here.
 
@@ -19,6 +19,7 @@ He states that recognizing the open front in integrated specifications lets disc
 - Every integrated specification is an open front; a choice is made to progress and recorded as a choice (point 21).
 - Understanding is derived from the defined problem and solution spaces and is never fitted from empirical results back to a principle. Optimizations are calculated from that grounding as well as measured, and what is derived passes between the routes (point 23).
 - What is derived is recorded as a prior, and the cost model decides whether to keep it or regenerate it (point 22).
+- A recursive relation between instances is a first-principles property of any generalised problem space, and each way of integrating it into a specification has a cost the cost model measures (points 26 and 27).
 - The method is a systematic extension of the standard scientific method and does not conflict with it (point 17).
 - (The session's own, proposed.) The statements under "What this asks of a session" are the form in which this discipline is written for an agent: they are re-read at each step, and the drift appears where they are not.
 
@@ -30,6 +31,7 @@ One guided session, 27 to 30 December 2026. (The session's own, proposed.) In it
 - state a result as the invariant principle plus a cost-model measurement, never as the extent of the empirical reach;
 - do not narrow what a part may be used for before the cost model decides;
 - do not look for a first principle in small-case counts: derive it from the defined object (point 23).
+- when he points to a property that emerges from first principles, treat it as a property under investigation and not as an absolute to be corrected. (The session's own, proposed.)
 
 The record of that session, with its drift log, is `schur_work_record.md` (section 4, items 5 to 5e). Each entry is a failure, who caught it, and the rule it produced.
 
